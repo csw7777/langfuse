@@ -62,8 +62,7 @@ export class MemberInviteError extends TRPCError {
 type InviteMemberParams = {
   ctx: MemberInviteContext;
   input: MemberInviteRoles & { email: string };
-  /** The feature the invitation was sent from; the members dialog unless named. */
-  source?: MemberInviteSource;
+  source: MemberInviteSource;
   /** Callers pick the email, e.g. the generic organization invite or the AI Gateway invite. */
   sendInvitationEmail: (recipient: {
     to: string;
@@ -196,7 +195,7 @@ export async function inviteMember({
   ctx,
   target: { org, project },
   input,
-  source = "members",
+  source,
   sendInvitationEmail,
   syncSfdcUserRole = syncSfdcUserRoleNow,
 }: InviteMemberParams & { target: MemberInviteTarget }): Promise<{
