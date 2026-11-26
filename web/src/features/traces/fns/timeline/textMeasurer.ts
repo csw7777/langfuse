@@ -1,4 +1,4 @@
-/* eslint-disable @repo/single-function-export-matching-filename -- TODO: split into one function per file */
+/* eslint-disable @repo/single-function-export-matching-filename */
 /**
  * Duration-label text measurement — ported from Sentry's
  * `traceRenderers/traceTextMeasurer.tsx`.
