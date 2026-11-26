@@ -1,3 +1,4 @@
+/* eslint-disable @repo/single-function-export-matching-filename -- TODO: split into one function per file */
 /**
  * A 2D viewport over the trace, driven like a map.
  *

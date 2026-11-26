@@ -1,3 +1,4 @@
+/* eslint-disable @repo/single-function-export-matching-filename -- TODO: split into one function per file */
 /**
  * Where a pointer-anchored tooltip goes, in viewport coordinates.
  *
